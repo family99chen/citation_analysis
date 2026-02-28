@@ -1,0 +1,1970 @@
+[
+  {
+    "analyzed_paper_id": "16596306561613591558",
+    "analyzed_paper_label": "Paper 1",
+    "analyzed_paper_title": "",
+    "analyzed_paper_authors": "",
+    "analyzed_paper_journal": "",
+    "cites_id": "16596306561613591558",
+    "total_citing_papers_fetched": 51,
+    "big_name_count": 12,
+    "citing_papers_with_big_names": [
+      {
+        "citing_paper_id": "iZw9tAPGiTgJ",
+        "citing_paper_title": "Generative face video coding techniques and standardization efforts: A review",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10533752/",
+        "citing_paper_summary": "B Chen, J Chen, S Wang, Y Ye - 2024 Data Compression …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "RiUuTyHiIG0J",
+        "citing_paper_title": "Generative visual compression: A review",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10647820/",
+        "citing_paper_summary": "B Chen, S Yin, P Chen, S Wang… - 2024 IEEE International …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "2cZP-Mt1x4IJ",
+        "citing_paper_title": "Stochastic latent talking face generation toward emotional expressions and head poses",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10237279/",
+        "citing_paper_summary": "Z Sheng, L Nie, M Zhang, X Chang… - IEEE Transactions on …, 2023 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 23789,
+            "h_index": 70,
+            "i10_index": 432,
+            "name": "Min Zhang",
+            "affiliations": "Professor of Computer Science, Soochow University",
+            "email": "Verified email at suda.edu.cn",
+            "interests": [
+              "Statistical Machine Translation",
+              "Natural Language Processing and Computational Linguistics",
+              "Intelligent Computing",
+              "Machine Learning"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 26428,
+            "h_index": 78,
+            "i10_index": 258,
+            "name": "Xiaojun Chang",
+            "affiliations": "Director of The ReLER Lab and Professor in Artificial Intelligence, University of Technology Sydney",
+            "email": "Verified email at uts.edu.au",
+            "interests": [
+              "Computer Vision",
+              "Deep Learning",
+              "Multimedia Computing",
+              "Video Analysis"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "8oKTYOBPovYJ",
+        "citing_paper_title": "Conditional residual coding: A remedy for bottleneck problems in conditional inter frame coding",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10416172/",
+        "citing_paper_summary": "F Brand, J Seiler, A Kaup - … on Circuits and Systems for Video …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 8060,
+            "h_index": 43,
+            "i10_index": 203,
+            "name": "André Kaup",
+            "affiliations": "Professor, Friedrich-Alexander University Erlangen-Nuremberg",
+            "email": "Verified email at fau.de",
+            "interests": [
+              "Image and Video Coding",
+              "Multimedia Signal Processing"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "t6e534pabykJ",
+        "citing_paper_title": "Survey on visual signal coding and processing with generative models: Technologies, standards, and optimization",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10535893/",
+        "citing_paper_summary": "Z Chen, H Sun, L Zhang, F Zhang - IEEE Journal on Emerging …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 15745,
+            "h_index": 65,
+            "i10_index": 230,
+            "name": "Zhibo Chen",
+            "affiliations": "Professor@University of Science and Technology of China",
+            "email": "Verified email at ieee.org",
+            "interests": [
+              "Generative AI",
+              "visual signal representation",
+              "video coding",
+              "video analysis and processing"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 4369,
+            "h_index": 27,
+            "i10_index": 60,
+            "name": "Heming Sun",
+            "affiliations": "Associate Professor, Faculty of Engineering, Yokohama National University",
+            "email": "Verified email at ynu.ac.jp",
+            "interests": [
+              "Image and Video Compression",
+              "Generative Model",
+              "FPGA",
+              "ASIC"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "6njW-wUhaNUJ",
+        "citing_paper_title": "Ultra-low bitrate face video compression based on conversions from 3d keypoints to 2d motion map",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10811831/",
+        "citing_paper_summary": "Z Wang, B Chen, S Wang, S Wang… - IEEE Transactions on …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "3kGi0KecAfcJ",
+        "citing_paper_title": "DeepDC: Deep distance correlation as a perceptual image quality evaluator",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/11271116/",
+        "citing_paper_summary": "H Zhu, B Chen, L Zhu, S Wang… - IEEE Transactions on …, 2025 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "Rm5dXHjrrIMJ",
+        "citing_paper_title": "Generative human video compression with multi-granularity temporal trajectory factorization",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/11119716/",
+        "citing_paper_summary": "S Yin, B Chen, S Wang, Y Ye - IEEE Transactions on Circuits …, 2025 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "iSHrUd-u8ukJ",
+        "citing_paper_title": "Large generative model-assisted talking-face semantic communication system",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/11224690/",
+        "citing_paper_summary": "F Jiang, S Tu, L Dong, C Pan, J Wang… - IEEE Journal on …, 2025 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 25627,
+            "h_index": 80,
+            "i10_index": 255,
+            "name": "Cunhua Pan",
+            "affiliations": "Professor, Southeast University",
+            "email": "Verified email at seu.edu.cn",
+            "interests": [
+              "RIS",
+              "UAV",
+              "ISAC",
+              "URLLC"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 21822,
+            "h_index": 71,
+            "i10_index": 340,
+            "name": "Jiangzhou Wang",
+            "affiliations": "Professor, University of Kent",
+            "email": "Verified email at kent.ac.uk",
+            "interests": [
+              "Mobile Communications"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "xOalI724TtAJ",
+        "citing_paper_title": "Enabling translatability of generative face video coding: A unified face feature transcoding framework",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10533757/",
+        "citing_paper_summary": "S Yin, B Chen, S Wang, Y Ye - 2024 Data Compression …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "UmzEWnlERDQJ",
+        "citing_paper_title": "Standardizing generative face video compression using supplemental enhancement information",
+        "citing_paper_link": "https://arxiv.org/abs/2410.15105",
+        "citing_paper_summary": "B Chen, Y Ye, J Chen, RL Liao, S Yin, S Wang… - arXiv preprint arXiv …, 2024 - arxiv.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "5kCyXE-r5igJ",
+        "citing_paper_title": "Peering into the sketch: Ultra-low bitrate face compression for joint human and machine perception",
+        "citing_paper_link": "https://dl.acm.org/doi/abs/10.1145/3581783.3613799",
+        "citing_paper_summary": "Y Mao, P Chen, S Wang, S Wang, D Wu - Proceedings of the 31st ACM …, 2023 - dl.acm.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "te-HMrPlwRcJ",
+        "citing_paper_title": "Semantic face compression for metaverse: A compact 3D descriptor based approach",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10505721/",
+        "citing_paper_summary": "B Li, B Chen, Z Wang, S Wang… - IEEE Transactions on …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "jHfM0oO_OyQJ",
+        "citing_paper_title": "Light-weighted temporal evolution inference for generative face video compression",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10743340/",
+        "citing_paper_summary": "Z Zhang, B Chen, S Yin, S Wang… - 2024 IEEE 26th …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "OaI9tqthGn0J",
+        "citing_paper_title": "A Hardware-Friendly Acceleration of VVC Affine Motion Estimation Using Decision Trees",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10703987/",
+        "citing_paper_summary": "R Viana, M Loose, R Ferreira, M Porto… - 2024 37th SBC …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 1874,
+            "h_index": 19,
+            "i10_index": 67,
+            "name": "Marcelo Schiavon Porto",
+            "affiliations": "Professor at Federal University of Pelotas",
+            "email": "Verified email at inf.ufpel.edu.br",
+            "interests": [
+              "Video coding",
+              "hardware architecture",
+              "motion estimation"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "X_M_bIsDnJ8J",
+        "citing_paper_title": "T-GVC: Trajectory-Guided Generative Video Coding at Ultra-Low Bitrates",
+        "citing_paper_link": "https://arxiv.org/abs/2507.07633",
+        "citing_paper_summary": "Z Wang, H Man, W Li, X Wang, X Fan… - arXiv preprint arXiv …, 2025 - arxiv.org",
+        "big_name_authors": [
+          {
+            "total_citations": 4416,
+            "h_index": 35,
+            "i10_index": 111,
+            "name": "Xiaopeng Fan",
+            "affiliations": "Professor, Harbin Institute of Technology",
+            "email": "Verified email at hit.edu.cn",
+            "interests": [
+              "Video/Image",
+              "Wireless"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "hSed4nyv4lUJ",
+        "citing_paper_title": "A Lightweight Dual-Mode Optimization for Generative Face Video Coding",
+        "citing_paper_link": "https://arxiv.org/abs/2508.13547",
+        "citing_paper_summary": "Z Zhang, S Yin, B Chen, RL Liao, S Wang… - arXiv preprint arXiv …, 2025 - arxiv.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "Uly9Ynex2dYJ",
+        "citing_paper_title": "Hardware Design for VVC Angular Intra Prediction Modes with Coding Efficiency Awareness",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10966271/",
+        "citing_paper_summary": "V Borges, M Perleberg, M Porto… - 2025 IEEE 16th Latin …, 2025 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 1874,
+            "h_index": 19,
+            "i10_index": 67,
+            "name": "Marcelo Schiavon Porto",
+            "affiliations": "Professor at Federal University of Pelotas",
+            "email": "Verified email at inf.ufpel.edu.br",
+            "interests": [
+              "Video coding",
+              "hardware architecture",
+              "motion estimation"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "sJUReVJl094J",
+        "citing_paper_title": "Compact Visual Data Representation for Green Multimedia–A Human Visual System Perspective",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10818693/",
+        "citing_paper_summary": "P Chen, X Fang, M Wang, S Wang… - IEEE Journal on …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "JgPKBccO8a0J",
+        "citing_paper_title": "A Survey on Compression and Quality Assessment Techniques for 3D Gaussian Splatting",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/11189884/",
+        "citing_paper_summary": "X Wu, X Liu, M Wang, S Wang… - … Symposium on Machine …, 2025 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "bnMhkaS6trAJ",
+        "citing_paper_title": "Fast VVC Affine Motion Estimation Using a Hardware-Friendly Machine Learning Method",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/11218687/",
+        "citing_paper_summary": "R Viana, M Loose, M Porto, G Corrêa… - 2025 38th SBC …, 2025 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 1874,
+            "h_index": 19,
+            "i10_index": 67,
+            "name": "Marcelo Schiavon Porto",
+            "affiliations": "Professor at Federal University of Pelotas",
+            "email": "Verified email at inf.ufpel.edu.br",
+            "interests": [
+              "Video coding",
+              "hardware architecture",
+              "motion estimation"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 1728,
+            "h_index": 17,
+            "i10_index": 41,
+            "name": "Guilherme Corrêa",
+            "affiliations": "Professor, Federal University of Pelotas (UFPel), Brazil",
+            "email": "Verified email at inf.ufpel.edu.br",
+            "interests": [
+              "visual signal processing",
+              "machine learning",
+              "VLSI design"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "Er_bpZ5VlL0J",
+        "citing_paper_title": "Fast VVC Angular Intra-Prediction for 360 Videos Based on Decision Trees",
+        "citing_paper_link": "https://sol.sbc.org.br/index.php/webmedia/article/view/38007",
+        "citing_paper_summary": "R Viana, I Storch, R Rosado, M Porto… - … on Multimedia and the …, 2025 - sol.sbc.org.br",
+        "big_name_authors": [
+          {
+            "total_citations": 1874,
+            "h_index": 19,
+            "i10_index": 67,
+            "name": "Marcelo Schiavon Porto",
+            "affiliations": "Professor at Federal University of Pelotas",
+            "email": "Verified email at inf.ufpel.edu.br",
+            "interests": [
+              "Video coding",
+              "hardware architecture",
+              "motion estimation"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "Fjw9TPH03AoJ",
+        "citing_paper_title": "Generative coding: Promise and challenges",
+        "citing_paper_link": "",
+        "citing_paper_summary": "S Ma, S Song, B Chen, Q Mao, X Fang… - … on Signal and …, 2025 - Now Publishers, Inc.",
+        "big_name_authors": [
+          {
+            "total_citations": 3327,
+            "h_index": 13,
+            "i10_index": 15,
+            "name": "Qi Mao",
+            "affiliations": "PhD, Peking University --> Professor, Communication University of China",
+            "email": "Verified email at cuc.edu.cn",
+            "interests": [
+              "AIGC",
+              "Intelligent Compression",
+              "Generative Compression"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      }
+    ],
+    "analyzed_at": "2026-02-27T21:33:32.878195"
+  },
+  {
+    "analyzed_paper_id": "2021173985283548498",
+    "analyzed_paper_label": "Paper 2",
+    "analyzed_paper_title": "",
+    "analyzed_paper_authors": "",
+    "analyzed_paper_journal": "",
+    "cites_id": "2021173985283548498",
+    "total_citing_papers_fetched": 25,
+    "big_name_count": 4,
+    "citing_papers_with_big_names": [
+      {
+        "citing_paper_id": "EJrv-tnySCMJ",
+        "citing_paper_title": "Towards analysis-friendly face representation with scalable feature and texture compression",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/9473014/",
+        "citing_paper_summary": "S Wang, S Wang, W Yang, X Zhang… - IEEE Transactions …, 2021 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 7273,
+            "h_index": 46,
+            "i10_index": 134,
+            "name": "Xinfeng Zhang （张新峰）",
+            "affiliations": "Associate Professor, University of Chinese Academic of Sciences",
+            "email": "Verified email at ucas.ac.cn",
+            "interests": [
+              "Image processing",
+              "Video coding",
+              "Image&Video quality assessment"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "Bo5PAKoN4TcJ",
+        "citing_paper_title": "Machine learning based efficient QT-MTT partitioning scheme for VVC intra encoders",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10004946/",
+        "citing_paper_summary": "A Tissier, W Hamidouche, SBD Mdalsi… - … on Circuits and …, 2023 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 4427,
+            "h_index": 35,
+            "i10_index": 118,
+            "name": "Hamidouche Wassim",
+            "affiliations": "Associate Professor",
+            "email": "Verified email at insarennes.fr",
+            "interests": [
+              "Video Coding",
+              "Video Streaming",
+              "Large Language Models",
+              "Vision Language Models"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "V0qQC9vvNBkJ",
+        "citing_paper_title": "Evolution of AVS video coding standards: Twenty years of innovation and development",
+        "citing_paper_link": "https://link.springer.com/article/10.1007/s11432-021-3461-9",
+        "citing_paper_summary": "S Ma, L Zhang, S Wang, C Jia, S Wang… - Science China …, 2022 - Springer",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "1bGHfkfd3RkJ",
+        "citing_paper_title": "High efficiency deep-learning based video compression",
+        "citing_paper_link": "https://dl.acm.org/doi/abs/10.1145/3661311",
+        "citing_paper_summary": "L Tang, X Zhang - ACM Transactions on Multimedia Computing …, 2024 - dl.acm.org",
+        "big_name_authors": [
+          {
+            "total_citations": 7273,
+            "h_index": 46,
+            "i10_index": 134,
+            "name": "Xinfeng Zhang （张新峰）",
+            "affiliations": "Associate Professor, University of Chinese Academic of Sciences",
+            "email": "Verified email at ucas.ac.cn",
+            "interests": [
+              "Image processing",
+              "Video coding",
+              "Image&Video quality assessment"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "ePTwGERVz4YJ",
+        "citing_paper_title": "NR-CNN: Nested-residual guided CNN in-loop filtering for video coding",
+        "citing_paper_link": "https://dl.acm.org/doi/abs/10.1145/3502723",
+        "citing_paper_summary": "K Lin, C Jia, X Zhang, S Wang, S Ma… - ACM Transactions on …, 2022 - dl.acm.org",
+        "big_name_authors": [
+          {
+            "total_citations": 7273,
+            "h_index": 46,
+            "i10_index": 134,
+            "name": "Xinfeng Zhang （张新峰）",
+            "affiliations": "Associate Professor, University of Chinese Academic of Sciences",
+            "email": "Verified email at ucas.ac.cn",
+            "interests": [
+              "Image processing",
+              "Video coding",
+              "Image&Video quality assessment"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "twKi9lhkqF0J",
+        "citing_paper_title": "Sub-sampled cross-component prediction for emerging video coding standards",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/9515710/",
+        "citing_paper_summary": "J Li, M Wang, L Zhang, S Wang… - … on Image Processing, 2021 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "tHImnEbvewYJ",
+        "citing_paper_title": "Low complexity quantization in high efficiency video coding",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/9149906/",
+        "citing_paper_summary": "M Wang, X Fang, S Tan, X Zhang, L Zhang - IEEE Access, 2020 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 7273,
+            "h_index": 46,
+            "i10_index": 134,
+            "name": "Xinfeng Zhang （张新峰）",
+            "affiliations": "Associate Professor, University of Chinese Academic of Sciences",
+            "email": "Verified email at ucas.ac.cn",
+            "interests": [
+              "Image processing",
+              "Video coding",
+              "Image&Video quality assessment"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "sJUReVJl094J",
+        "citing_paper_title": "Compact Visual Data Representation for Green Multimedia–A Human Visual System Perspective",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10818693/",
+        "citing_paper_summary": "P Chen, X Fang, M Wang, S Wang… - IEEE Journal on …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "URe_BCKhCLAJ",
+        "citing_paper_title": "Deep learning based intra prediction filter in avs3",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/9105996/",
+        "citing_paper_summary": "C Sun, X Fan, D Zhao - 2020 IEEE International Conference on …, 2020 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 4416,
+            "h_index": 35,
+            "i10_index": 111,
+            "name": "Xiaopeng Fan",
+            "affiliations": "Professor, Harbin Institute of Technology",
+            "email": "Verified email at hit.edu.cn",
+            "interests": [
+              "Video/Image",
+              "Wireless"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      }
+    ],
+    "analyzed_at": "2026-02-27T21:34:40.970963"
+  },
+  {
+    "analyzed_paper_id": "2542549007682476560",
+    "analyzed_paper_label": "Paper 3",
+    "analyzed_paper_title": "",
+    "analyzed_paper_authors": "",
+    "analyzed_paper_journal": "",
+    "cites_id": "2542549007682476560",
+    "total_citing_papers_fetched": 83,
+    "big_name_count": 22,
+    "citing_papers_with_big_names": [
+      {
+        "citing_paper_id": "0K_mfvrzZmIJ",
+        "citing_paper_title": "Collaborative intelligence: Challenges and opportunities",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/9413943/",
+        "citing_paper_summary": "IV Bajić, W Lin, Y Tian - ICASSP 2021-2021 IEEE International …, 2021 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 7358,
+            "h_index": 42,
+            "i10_index": 139,
+            "name": "Ivan Bajic",
+            "affiliations": "Professor of Engineering Science, Simon Fraser University",
+            "email": "Verified email at ensc.sfu.ca",
+            "interests": [
+              "Image and Video Coding",
+              "Compressed Vision",
+              "Coding for Machines",
+              "Collaborative Intelligence"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 39805,
+            "h_index": 101,
+            "i10_index": 492,
+            "name": "Weisi Lin",
+            "affiliations": "President's Chair Professor in Computer Science, CCDS, Nanyang Technological University",
+            "email": "Verified email at ntu.edu.sg",
+            "interests": [
+              "Perception-inspired signal modeling",
+              "perceptual multimedia quality evaluation",
+              "video compression"
+            ],
+            "position": "Chair Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "RiUuTyHiIG0J",
+        "citing_paper_title": "Generative visual compression: A review",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10647820/",
+        "citing_paper_summary": "B Chen, S Yin, P Chen, S Wang… - 2024 IEEE International …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "2SQSS1Ew9EUJ",
+        "citing_paper_title": "Rate-distortion-cognition controllable versatile neural image compression",
+        "citing_paper_link": "https://link.springer.com/chapter/10.1007/978-3-031-72992-8_19",
+        "citing_paper_summary": "J Liu, R Feng, Y Qi, Q Chen, Z Chen, W Zeng… - European Conference on …, 2024 - Springer",
+        "big_name_authors": [
+          {
+            "total_citations": 15745,
+            "h_index": 65,
+            "i10_index": 230,
+            "name": "Zhibo Chen",
+            "affiliations": "Professor@University of Science and Technology of China",
+            "email": "Verified email at ieee.org",
+            "interests": [
+              "Generative AI",
+              "visual signal representation",
+              "video coding",
+              "video analysis and processing"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 36797,
+            "h_index": 87,
+            "i10_index": 283,
+            "name": "Wenjun (Kevin) Zeng, Ph.D., IEEE Fellow, Fellow of CAE",
+            "affiliations": "Vice President - Research, Eastern Institute of Technology, Ningbo",
+            "email": "Verified email at eitech.edu.cn",
+            "interests": [
+              "Artificial intelligence",
+              "computer vision",
+              "digital twin",
+              "multimedia communications/security"
+            ],
+            "position": "President",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "svH5fZnRLpkJ",
+        "citing_paper_title": "Video coding for machines: Compact visual representation compression for intelligent collaborative analytics",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10440522/",
+        "citing_paper_summary": "W Yang, H Huang, Y Hu, LY Duan… - IEEE Transactions on …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 17225,
+            "h_index": 61,
+            "i10_index": 193,
+            "name": "Ling-Yu Duan 段凌宇",
+            "affiliations": "Full Professor, School of Computer Science, Peking University",
+            "email": "Verified email at pku.edu.cn",
+            "interests": [],
+            "position": "Full Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "SCNg9v78sxgJ",
+        "citing_paper_title": "DeepSVC: Deep scalable video coding for both machine and human vision",
+        "citing_paper_link": "https://dl.acm.org/doi/abs/10.1145/3581783.3612500",
+        "citing_paper_summary": "H Lin, B Chen, Z Zhang, J Lin, X Wang… - Proceedings of the 31st …, 2023 - dl.acm.org",
+        "big_name_authors": [
+          {
+            "total_citations": 4502,
+            "h_index": 35,
+            "i10_index": 65,
+            "name": "WANG Xu (王旭)",
+            "affiliations": "Professor, Shenzhen University",
+            "email": "Verified email at szu.edu.cn",
+            "interests": [
+              "Video Coding",
+              "3D Vision"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "yPREb_g1SycJ",
+        "citing_paper_title": "Scalable face image coding via StyleGAN prior: Toward compression for human-machine collaborative vision",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10372532/",
+        "citing_paper_summary": "Q Mao, C Wang, M Wang, S Wang… - … on Image Processing, 2023 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 3327,
+            "h_index": 13,
+            "i10_index": 15,
+            "name": "Qi Mao",
+            "affiliations": "PhD, Peking University --> Professor, Communication University of China",
+            "email": "Verified email at cuc.edu.cn",
+            "interests": [
+              "AIGC",
+              "Intelligent Compression",
+              "Generative Compression"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "MCycnbkD1QkJ",
+        "citing_paper_title": "Rethinking semantic image compression: Scalable representation with cross-modality transfer",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10032603/",
+        "citing_paper_summary": "P Zhang, S Wang, M Wang, J Li… - IEEE Transactions on …, 2023 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "ngnX8oUTaX8J",
+        "citing_paper_title": "Digital retina: A way to make the city brain more efficient by visual coding",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/9514562/",
+        "citing_paper_summary": "W Gao, S Ma, L Duan, Y Tian, P Xing… - … on Circuits and …, 2021 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 17225,
+            "h_index": 61,
+            "i10_index": 193,
+            "name": "Ling-Yu Duan 段凌宇",
+            "affiliations": "Full Professor, School of Computer Science, Peking University",
+            "email": "Verified email at pku.edu.cn",
+            "interests": [],
+            "position": "Full Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "jra3msIgo7IJ",
+        "citing_paper_title": "High efficiency image compression for large visual-language models",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10738826/",
+        "citing_paper_summary": "B Li, S Wang, S Wang, Y Ye - … on Circuits and Systems for Video …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "4zp38HVZjSYJ",
+        "citing_paper_title": "Task-driven video compression for humans and machines: Framework design and optimization",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10004012/",
+        "citing_paper_summary": "X Yi, H Wang, S Kwong, CCJ Kuo - IEEE Transactions on …, 2022 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 54166,
+            "h_index": 109,
+            "i10_index": 738,
+            "name": "C.-C. Jay Kuo",
+            "affiliations": "Ming Hsieh Chair Professor in ECE-Systems, University of Southern California",
+            "email": "Verified email at usc.edu",
+            "interests": [
+              "Multimedia",
+              "Visual Computing",
+              "Video Coding",
+              "Green AI",
+              "Green Learning"
+            ],
+            "position": "Chair Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "ALgavSmfTncJ",
+        "citing_paper_title": "Prompt-icm: A unified framework towards image coding for machines with task-driven prompts",
+        "citing_paper_link": "https://arxiv.org/abs/2305.02578",
+        "citing_paper_summary": "R Feng, J Liu, X Jin, X Pan, H Sun, Z Chen - arXiv preprint arXiv …, 2023 - arxiv.org",
+        "big_name_authors": [
+          {
+            "total_citations": 4369,
+            "h_index": 27,
+            "i10_index": 60,
+            "name": "Heming Sun",
+            "affiliations": "Associate Professor, Faculty of Engineering, Yokohama National University",
+            "email": "Verified email at ynu.ac.jp",
+            "interests": [
+              "Image and Video Compression",
+              "Generative Model",
+              "FPGA",
+              "ASIC"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 15745,
+            "h_index": 65,
+            "i10_index": 230,
+            "name": "Zhibo Chen",
+            "affiliations": "Professor@University of Science and Technology of China",
+            "email": "Verified email at ieee.org",
+            "interests": [
+              "Generative AI",
+              "visual signal representation",
+              "video coding",
+              "video analysis and processing"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "d5BCk5G7HMAJ",
+        "citing_paper_title": "Unified coding for both human perception and generalized machine analytics with CLIP supervision",
+        "citing_paper_link": "https://ojs.aaai.org/index.php/AAAI/article/view/33031",
+        "citing_paper_summary": "K Yin, Q Liu, X Shen, Y He, W Yang… - Proceedings of the AAAI …, 2025 - ojs.aaai.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "azXs2ruK-7oJ",
+        "citing_paper_title": "Unified architecture adaptation for compressed domain semantic inference",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10029924/",
+        "citing_paper_summary": "Z Duan, Z Ma, F Zhu - … Transactions on Circuits and Systems for …, 2023 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 5921,
+            "h_index": 38,
+            "i10_index": 100,
+            "name": "Fengqing Maggie Zhu",
+            "affiliations": "Associate Professor of Electrical and Computer Engineering, Purdue University",
+            "email": "Verified email at purdue.edu",
+            "interests": [
+              "Image Processing",
+              "Image and Video Coding",
+              "Computer Vision",
+              "Smart Health"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "XSSaWnZ5-CwJ",
+        "citing_paper_title": "Learned image compression for both humans and machines via dynamic adaptation",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10647464/",
+        "citing_paper_summary": "L Zhu, B Li, R Lu, P Chen, Q Mao… - … on Image Processing …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 3327,
+            "h_index": 13,
+            "i10_index": 15,
+            "name": "Qi Mao",
+            "affiliations": "PhD, Peking University --> Professor, Communication University of China",
+            "email": "Verified email at cuc.edu.cn",
+            "interests": [
+              "AIGC",
+              "Intelligent Compression",
+              "Generative Compression"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "C9-o3WXbLvIJ",
+        "citing_paper_title": "DT-UFC: Universal Large Model Feature Coding via Peaky-to-Balanced Distribution Transformation",
+        "citing_paper_link": "https://dl.acm.org/doi/abs/10.1145/3746027.3755814",
+        "citing_paper_summary": "C Gao, Z Liu, L Li, D Liu, X Sun, W Lin - Proceedings of the 33rd ACM …, 2025 - dl.acm.org",
+        "big_name_authors": [
+          {
+            "total_citations": 39805,
+            "h_index": 101,
+            "i10_index": 492,
+            "name": "Weisi Lin",
+            "affiliations": "President's Chair Professor in Computer Science, CCDS, Nanyang Technological University",
+            "email": "Verified email at ntu.edu.sg",
+            "interests": [
+              "Perception-inspired signal modeling",
+              "perceptual multimedia quality evaluation",
+              "video compression"
+            ],
+            "position": "Chair Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "D4Gew90Lh6YJ",
+        "citing_paper_title": "Just recognizable distortion for machine vision oriented image and video coding",
+        "citing_paper_link": "https://link.springer.com/article/10.1007/s11263-021-01505-4",
+        "citing_paper_summary": "Q Zhang, S Wang, X Zhang, S Ma, W Gao - International Journal of …, 2021 - Springer",
+        "big_name_authors": [
+          {
+            "total_citations": 7273,
+            "h_index": 46,
+            "i10_index": 134,
+            "name": "Xinfeng Zhang （张新峰）",
+            "affiliations": "Associate Professor, University of Chinese Academic of Sciences",
+            "email": "Verified email at ucas.ac.cn",
+            "interests": [
+              "Image processing",
+              "Video coding",
+              "Image&Video quality assessment"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "Jx7e1VWszsgJ",
+        "citing_paper_title": "Semantic-aware visual decomposition for image coding",
+        "citing_paper_link": "https://link.springer.com/article/10.1007/s11263-023-01809-7",
+        "citing_paper_summary": "J Chang, J Zhang, J Li, S Wang, Q Mao, C Jia… - International Journal of …, 2023 - Springer",
+        "big_name_authors": [
+          {
+            "total_citations": 16800,
+            "h_index": 63,
+            "i10_index": 140,
+            "name": "Jian Zhang（张健）",
+            "affiliations": "Associate Professor, School of Electronic and Computer Engineering, Peking University",
+            "email": "Verified email at pku.edu.cn",
+            "interests": [
+              "Image Restoration",
+              "Compressed Sensing",
+              "Image Generation",
+              "Computational Imaging",
+              "Image Editing"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 3327,
+            "h_index": 13,
+            "i10_index": 15,
+            "name": "Qi Mao",
+            "affiliations": "PhD, Peking University --> Professor, Communication University of China",
+            "email": "Verified email at cuc.edu.cn",
+            "interests": [
+              "AIGC",
+              "Intelligent Compression",
+              "Generative Compression"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "CKiKfBD5uL8J",
+        "citing_paper_title": "Unified and scalable deep image compression framework for human and machine",
+        "citing_paper_link": "https://dl.acm.org/doi/abs/10.1145/3678472",
+        "citing_paper_summary": "G Zhang, X Zhang, L Tang - ACM Transactions on Multimedia …, 2024 - dl.acm.org",
+        "big_name_authors": [
+          {
+            "total_citations": 7273,
+            "h_index": 46,
+            "i10_index": 134,
+            "name": "Xinfeng Zhang （张新峰）",
+            "affiliations": "Associate Professor, University of Chinese Academic of Sciences",
+            "email": "Verified email at ucas.ac.cn",
+            "interests": [
+              "Image processing",
+              "Video coding",
+              "Image&Video quality assessment"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "ih3AYzFYfCAJ",
+        "citing_paper_title": "Prior-guided contrastive image compression for underwater machine vision",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/9984191/",
+        "citing_paper_summary": "Z Fang, L Shen, M Li, Z Wang… - IEEE Transactions on …, 2022 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 7199,
+            "h_index": 44,
+            "i10_index": 140,
+            "name": "Liquan Shen(沈礼权)",
+            "affiliations": "Professor of signal processing, Shanghai University",
+            "email": "Verified email at shu.edu.cn",
+            "interests": [
+              "3D image processing",
+              "underwater image",
+              "video quality assessment",
+              "HEVC",
+              "3D video coding"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "P5ACjeBHuCIJ",
+        "citing_paper_title": "Priors guided extreme underwater image compression for machine vision and human vision",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10058091/",
+        "citing_paper_summary": "Z Fang, L Shen, M Li, Z Wang… - IEEE Journal of Oceanic …, 2023 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 7199,
+            "h_index": 44,
+            "i10_index": 140,
+            "name": "Liquan Shen(沈礼权)",
+            "affiliations": "Professor of signal processing, Shanghai University",
+            "email": "Verified email at shu.edu.cn",
+            "interests": [
+              "3D image processing",
+              "underwater image",
+              "video quality assessment",
+              "HEVC",
+              "3D video coding"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "5kCyXE-r5igJ",
+        "citing_paper_title": "Peering into the sketch: Ultra-low bitrate face compression for joint human and machine perception",
+        "citing_paper_link": "https://dl.acm.org/doi/abs/10.1145/3581783.3613799",
+        "citing_paper_summary": "Y Mao, P Chen, S Wang, S Wang, D Wu - Proceedings of the 31st ACM …, 2023 - dl.acm.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "I7G3eIxh9QoJ",
+        "citing_paper_title": "Perceptual video coding for machines via satisfied machine ratio modeling",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10508463/",
+        "citing_paper_summary": "Q Zhang, S Wang, X Zhang, C Jia… - … on Pattern Analysis …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 7273,
+            "h_index": 46,
+            "i10_index": 134,
+            "name": "Xinfeng Zhang （张新峰）",
+            "affiliations": "Associate Professor, University of Chinese Academic of Sciences",
+            "email": "Verified email at ucas.ac.cn",
+            "interests": [
+              "Image processing",
+              "Video coding",
+              "Image&Video quality assessment"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "H58AuURPvhMJ",
+        "citing_paper_title": "Visual data compression for metaverse: Technology, standard, and challenges",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10271786/",
+        "citing_paper_summary": "P Chen, B Chen, M Wang, S Wang… - 2023 IEEE International …, 2023 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "FbCjhHTWwrkJ",
+        "citing_paper_title": "Human-Machine Collaborative Image and Video Compression: A Survey",
+        "citing_paper_link": "https://scholars.cityu.edu.hk/en/publications/human-machine-collaborative-image-and-video-compression-a-survey/",
+        "citing_paper_summary": "H Li, X Zhang, S Wang, S Wang… - APSIPA Transactions on …, 2024 - scholars.cityu.edu.hk",
+        "big_name_authors": [
+          {
+            "total_citations": 7273,
+            "h_index": 46,
+            "i10_index": 134,
+            "name": "Xinfeng Zhang （张新峰）",
+            "affiliations": "Associate Professor, University of Chinese Academic of Sciences",
+            "email": "Verified email at ucas.ac.cn",
+            "interests": [
+              "Image processing",
+              "Video coding",
+              "Image&Video quality assessment"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "sFZtweS6t6sJ",
+        "citing_paper_title": "On Demand Secure Scalable Video Streaming for Both Human and Machine Applications",
+        "citing_paper_link": "https://www.mdpi.com/1424-8220/26/4/1285",
+        "citing_paper_summary": "A Zain, Y Fan, J Zhou - Sensors, 2026 - mdpi.com",
+        "big_name_authors": [
+          {
+            "total_citations": 2136,
+            "h_index": 22,
+            "i10_index": 66,
+            "name": "Yibo Fan",
+            "affiliations": "Professor, Fudan University",
+            "email": "Verified email at fudan.edu.cn",
+            "interests": [
+              "Video Coding",
+              "Image Processing",
+              "Processor",
+              "VLSI Design"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "-xbHTYuQ3tgJ",
+        "citing_paper_title": "Facial image compression via neural image manifold compression",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10122667/",
+        "citing_paper_summary": "W Yang, H Huang, J Liu, AC Kot - IEEE Transactions on …, 2023 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 27594,
+            "h_index": 75,
+            "i10_index": 181,
+            "name": "Jiaying Liu",
+            "affiliations": "Professor, IEEE Fellow, Wangxuan Institute of Computer Technology, Peking University",
+            "email": "Verified email at pku.edu.cn",
+            "interests": [
+              "Image/Video Compression",
+              "Visual Computing",
+              "Computer Vision"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "f4Y_4PRQMdwJ",
+        "citing_paper_title": "Compressed feature quality assessment: Dataset and baselines",
+        "citing_paper_link": "https://dl.acm.org/doi/abs/10.1145/3746027.3758309",
+        "citing_paper_summary": "C Gao, W Zhou, G Lin, W Lin - … of the 33rd ACM International Conference …, 2025 - dl.acm.org",
+        "big_name_authors": [
+          {
+            "total_citations": 58364,
+            "h_index": 104,
+            "i10_index": 1092,
+            "name": "Wei Zhou",
+            "affiliations": "Professor,State Key Laboratory of Water Resources and Hydropower Engineering Science,Wuhan",
+            "email": "Verified email at whu.edu.cn",
+            "interests": [
+              "numerical simulation",
+              "granular material",
+              "concrete"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 39805,
+            "h_index": 101,
+            "i10_index": 492,
+            "name": "Weisi Lin",
+            "affiliations": "President's Chair Professor in Computer Science, CCDS, Nanyang Technological University",
+            "email": "Verified email at ntu.edu.sg",
+            "interests": [
+              "Perception-inspired signal modeling",
+              "perceptual multimedia quality evaluation",
+              "video compression"
+            ],
+            "position": "Chair Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "YuvLeOWI4ooJ",
+        "citing_paper_title": "Feature Quality Assessment: A Database and A Lightweight Objective Method",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/11125899/",
+        "citing_paper_summary": "S Wang, P An, C Yang, G Li, X Huang… - IEEE Transactions on …, 2025 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 2579,
+            "h_index": 22,
+            "i10_index": 30,
+            "name": "Gongyang Li",
+            "affiliations": "Associate Professor, Shanghai University",
+            "email": "Verified email at shu.edu.cn",
+            "interests": [
+              "Computer vision",
+              "Multi-modal data processing",
+              "Saliency detection",
+              "Object segmentation"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "Af0yAJ61LsoJ",
+        "citing_paper_title": "Generic feature extraction and compression for human and machine-oriented vision",
+        "citing_paper_link": "https://www.sciencedirect.com/science/article/pii/S0165168425004852",
+        "citing_paper_summary": "K Huang, P An, C Yang, S Wang, X Huang, L Shen - Signal Processing, 2025 - Elsevier",
+        "big_name_authors": [
+          {
+            "total_citations": 7199,
+            "h_index": 44,
+            "i10_index": 140,
+            "name": "Liquan Shen(沈礼权)",
+            "affiliations": "Professor of signal processing, Shanghai University",
+            "email": "Verified email at shu.edu.cn",
+            "interests": [
+              "3D image processing",
+              "underwater image",
+              "video quality assessment",
+              "HEVC",
+              "3D video coding"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "zewcOk2wdzcJ",
+        "citing_paper_title": "Towards 360 image compression for machines via modulating pixel significance",
+        "citing_paper_link": "https://link.springer.com/article/10.1007/s11042-024-19139-2",
+        "citing_paper_summary": "S Zheng, X Shen, Q Zhang, Z Chen, W Yang… - Multimedia Tools and …, 2024 - Springer",
+        "big_name_authors": [
+          {
+            "total_citations": 4502,
+            "h_index": 35,
+            "i10_index": 65,
+            "name": "WANG Xu (王旭)",
+            "affiliations": "Professor, Shenzhen University",
+            "email": "Verified email at szu.edu.cn",
+            "interests": [
+              "Video Coding",
+              "3D Vision"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "tkLUrV9Ao6UJ",
+        "citing_paper_title": "Toward On-Demand Transmission: Joint Feature and Image Coding With Reversible Neural Networks",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10510495/",
+        "citing_paper_summary": "H Tu, L Li, W Zhou, H Li - … on Circuits and Systems for Video …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 26588,
+            "h_index": 75,
+            "i10_index": 240,
+            "name": "Wengang Zhou",
+            "affiliations": "Professor, EEIS Department, University of Science and Technology of China",
+            "email": "Verified email at ustc.edu.cn",
+            "interests": [
+              "Multimedia Retrieval",
+              "Computer Vision",
+              "Computer Game"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "9cDZsGWXgaYJ",
+        "citing_paper_title": "Coding for Intelligence from the Perspective of Category",
+        "citing_paper_link": "https://arxiv.org/abs/2407.01017",
+        "citing_paper_summary": "W Yang, Z Hu, L Lin, J Liu, LY Duan - arXiv preprint arXiv:2407.01017, 2024 - arxiv.org",
+        "big_name_authors": [
+          {
+            "total_citations": 27594,
+            "h_index": 75,
+            "i10_index": 181,
+            "name": "Jiaying Liu",
+            "affiliations": "Professor, IEEE Fellow, Wangxuan Institute of Computer Technology, Peking University",
+            "email": "Verified email at pku.edu.cn",
+            "interests": [
+              "Image/Video Compression",
+              "Visual Computing",
+              "Computer Vision"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 17225,
+            "h_index": 61,
+            "i10_index": 193,
+            "name": "Ling-Yu Duan 段凌宇",
+            "affiliations": "Full Professor, School of Computer Science, Peking University",
+            "email": "Verified email at pku.edu.cn",
+            "interests": [],
+            "position": "Full Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "jbSKpvSrJrYJ",
+        "citing_paper_title": "UniMIC: Token-Based Multimodal Interactive Coding for Human-AI Collaboration",
+        "citing_paper_link": "https://arxiv.org/abs/2509.22570",
+        "citing_paper_summary": "Q Mao, T Yang, J Li, B Li, L Jin, Y Lu - arXiv preprint arXiv:2509.22570, 2025 - arxiv.org",
+        "big_name_authors": [
+          {
+            "total_citations": 3327,
+            "h_index": 13,
+            "i10_index": 15,
+            "name": "Qi Mao",
+            "affiliations": "PhD, Peking University --> Professor, Communication University of China",
+            "email": "Verified email at cuc.edu.cn",
+            "interests": [
+              "AIGC",
+              "Intelligent Compression",
+              "Generative Compression"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "_gjsPQjZUckJ",
+        "citing_paper_title": "Distance-based feature repack algorithm for video coding for machines",
+        "citing_paper_link": "https://www.sciencedirect.com/science/article/pii/S1047320324001056",
+        "citing_paper_summary": "Y Zhang, X Gong, H Yu, Z Wu, L Yu - Journal of Visual Communication and …, 2024 - Elsevier",
+        "big_name_authors": [
+          {
+            "total_citations": 8294,
+            "h_index": 46,
+            "i10_index": 140,
+            "name": "Lu Yu",
+            "affiliations": "Professor of Institute of Information and Communication Engineering, Zhejiang University",
+            "email": "Verified email at zju.edu.cn",
+            "interests": [
+              "Video Coding",
+              "Multimedia Communication"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "qxlBjCA3HFAJ",
+        "citing_paper_title": "Task–Adapted Learnable Embedded Quantization for Scalable Human-Machine Image Compression",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10824850/",
+        "citing_paper_summary": "S Li, S Ma, W Dai, N Kan, F Cheng, C Li… - … on Circuits and …, 2025 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 2447,
+            "h_index": 29,
+            "i10_index": 66,
+            "name": "Chenglin Li",
+            "affiliations": "Professor, Department of Electronic Engineering, Shanghai Jiao Tong University",
+            "email": "Verified email at sjtu.edu.cn",
+            "interests": [
+              "Multimedia communications",
+              "adaptive video streaming",
+              "deep reinforcement learning",
+              "distributed and federated learning"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "tHImnEbvewYJ",
+        "citing_paper_title": "Low complexity quantization in high efficiency video coding",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/9149906/",
+        "citing_paper_summary": "M Wang, X Fang, S Tan, X Zhang, L Zhang - IEEE Access, 2020 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 7273,
+            "h_index": 46,
+            "i10_index": 134,
+            "name": "Xinfeng Zhang （张新峰）",
+            "affiliations": "Associate Professor, University of Chinese Academic of Sciences",
+            "email": "Verified email at ucas.ac.cn",
+            "interests": [
+              "Image processing",
+              "Video coding",
+              "Image&Video quality assessment"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "sJUReVJl094J",
+        "citing_paper_title": "Compact Visual Data Representation for Green Multimedia–A Human Visual System Perspective",
+        "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10818693/",
+        "citing_paper_summary": "P Chen, X Fang, M Wang, S Wang… - IEEE Journal on …, 2024 - ieeexplore.ieee.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "ifwg1kHZ6UwJ",
+        "citing_paper_title": "Compact Visual Data Representation for Multimedia Search and Analytics",
+        "citing_paper_link": "https://dl.acm.org/doi/abs/10.1145/3652583.3658597",
+        "citing_paper_summary": "S Wang, X Zhang - Proceedings of the 2024 International Conference on …, 2024 - dl.acm.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          },
+          {
+            "total_citations": 7273,
+            "h_index": 46,
+            "i10_index": 134,
+            "name": "Xinfeng Zhang （张新峰）",
+            "affiliations": "Associate Professor, University of Chinese Academic of Sciences",
+            "email": "Verified email at ucas.ac.cn",
+            "interests": [
+              "Image processing",
+              "Video coding",
+              "Image&Video quality assessment"
+            ],
+            "position": "Associate Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "lIZvLHtv8lsJ",
+        "citing_paper_title": "Digital Multimedia Communications: 21st International Forum on Digital TV and Wireless Multimedia Communications, IFTC 2024, Hainan, China, November 28 …",
+        "citing_paper_link": "https://books.google.com/books?hl=zh-CN&lr=&id=EYNUEQAAQBAJ&oi=fnd&pg=PR5&ots=JjVVkpG-5Z&sig=fha84S-kviuGfSsqvF9mx9QUqyI",
+        "citing_paper_summary": "G Zhai, J Zhou, L Ye, H Yang, P An - 2025 - books.google.com",
+        "big_name_authors": [
+          {
+            "total_citations": 30690,
+            "h_index": 83,
+            "i10_index": 455,
+            "name": "Guangtao Zhai",
+            "affiliations": "Professor, IEEE Fellow, Shanghai Jiao Tong University",
+            "email": "Verified email at sjtu.edu.cn",
+            "interests": [
+              "Multimedia Signal Processing",
+              "Visual Quality Assessment",
+              "QoE",
+              "AI Evaluation",
+              "Displays"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      },
+      {
+        "citing_paper_id": "jfJrdD4JfmIJ",
+        "citing_paper_title": "Just noticeable difference modeling for face recognition system",
+        "citing_paper_link": "https://arxiv.org/abs/2209.05856",
+        "citing_paper_summary": "Y Tian, Z Ni, B Chen, S Wang, S Wang, H Wang… - arXiv preprint arXiv …, 2022 - arxiv.org",
+        "big_name_authors": [
+          {
+            "total_citations": 22086,
+            "h_index": 69,
+            "i10_index": 299,
+            "name": "Shiqi Wang 王诗淇",
+            "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+            "email": "Verified email at cityu.edu.hk",
+            "interests": [
+              "AI",
+              "Visual Communication",
+              "Multimedia",
+              "Vision",
+              "Information Forensics and Security"
+            ],
+            "position": "Professor",
+            "is_senior_position": true
+          }
+        ]
+      }
+    ],
+    "analyzed_at": "2026-02-27T21:40:56.662877"
+  }
+]

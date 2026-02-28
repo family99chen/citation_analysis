@@ -1,0 +1,357 @@
+[
+  {
+    "analyzed_paper_id": "16596306561613591558",
+    "analyzed_paper_title": "",
+    "citing_paper_id": "iZw9tAPGiTgJ",
+    "citing_paper_title": "Generative face video coding techniques and standardization efforts: A review",
+    "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10533752/",
+    "big_name_authors": [
+      {
+        "total_citations": 22086,
+        "h_index": 69,
+        "i10_index": 299,
+        "name": "Shiqi Wang 王诗淇",
+        "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+        "email": "Verified email at cityu.edu.hk",
+        "interests": [
+          "AI",
+          "Visual Communication",
+          "Multimedia",
+          "Vision",
+          "Information Forensics and Security"
+        ],
+        "position": "Professor",
+        "is_senior_position": true
+      }
+    ],
+    "source_type": "html",
+    "snippets": [
+      "Privacy & Opting Out of Cookies",
+      "A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.",
+      "© Copyright 2026 IEEE - All rights reserved. Use of this web site signifies your agreement to the terms and conditions."
+    ],
+    "llm_judgement": {
+      "stance": "uncertain",
+      "evaluation": "引用论文没有直接评价目标论文的内容或方法，因此无法确定其态度。引用片段主要涉及隐私政策和组织信息，缺乏对目标论文的具体分析。",
+      "evidence": [
+        "引用论文中提到的隐私政策与目标论文无关。",
+        "引用的组织信息与目标论文的评价无关。",
+        "没有提供关于目标论文的有效性或局限性的具体评论。"
+      ],
+      "confidence": 0.0
+    }
+  },
+  {
+    "analyzed_paper_id": "16596306561613591558",
+    "analyzed_paper_title": "",
+    "citing_paper_id": "RiUuTyHiIG0J",
+    "citing_paper_title": "Generative visual compression: A review",
+    "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10647820/",
+    "big_name_authors": [
+      {
+        "total_citations": 22086,
+        "h_index": 69,
+        "i10_index": 299,
+        "name": "Shiqi Wang 王诗淇",
+        "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+        "email": "Verified email at cityu.edu.hk",
+        "interests": [
+          "AI",
+          "Visual Communication",
+          "Multimedia",
+          "Vision",
+          "Information Forensics and Security"
+        ],
+        "position": "Professor",
+        "is_senior_position": true
+      }
+    ],
+    "source_type": "html",
+    "snippets": [
+      "Privacy & Opting Out of Cookies",
+      "A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.",
+      "© Copyright 2026 IEEE - All rights reserved. Use of this web site signifies your agreement to the terms and conditions."
+    ],
+    "llm_judgement": {
+      "stance": "uncertain",
+      "evaluation": "引用论文没有直接评价目标论文的内容或方法，因此无法确定其态度。引用片段主要涉及隐私政策和IEEE的组织信息，缺乏具体的评价。",
+      "evidence": [
+        "引用论文中提到的内容与目标论文无直接关联。",
+        "引用片段主要涉及隐私政策和组织信息，没有对目标论文的评价。",
+        "缺乏对目标论文方法有效性或局限性的讨论。"
+      ],
+      "confidence": 0.5
+    }
+  },
+  {
+    "analyzed_paper_id": "16596306561613591558",
+    "analyzed_paper_title": "",
+    "citing_paper_id": "2cZP-Mt1x4IJ",
+    "citing_paper_title": "Stochastic latent talking face generation toward emotional expressions and head poses",
+    "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10237279/",
+    "big_name_authors": [
+      {
+        "total_citations": 23789,
+        "h_index": 70,
+        "i10_index": 432,
+        "name": "Min Zhang",
+        "affiliations": "Professor of Computer Science, Soochow University",
+        "email": "Verified email at suda.edu.cn",
+        "interests": [
+          "Statistical Machine Translation",
+          "Natural Language Processing and Computational Linguistics",
+          "Intelligent Computing",
+          "Machine Learning"
+        ],
+        "position": "Professor",
+        "is_senior_position": true
+      },
+      {
+        "total_citations": 26428,
+        "h_index": 78,
+        "i10_index": 258,
+        "name": "Xiaojun Chang",
+        "affiliations": "Director of The ReLER Lab and Professor in Artificial Intelligence, University of Technology Sydney",
+        "email": "Verified email at uts.edu.au",
+        "interests": [
+          "Computer Vision",
+          "Deep Learning",
+          "Multimedia Computing",
+          "Video Analysis"
+        ],
+        "position": "Professor",
+        "is_senior_position": true
+      }
+    ],
+    "source_type": "html",
+    "snippets": [
+      "Privacy & Opting Out of Cookies",
+      "A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.",
+      "© Copyright 2026 IEEE - All rights reserved. Use of this web site signifies your agreement to the terms and conditions."
+    ],
+    "llm_judgement": {
+      "stance": "uncertain",
+      "evaluation": "引用论文没有直接评价目标论文的内容或方法，因此无法明确判断其态度。引用片段主要涉及版权和组织信息，没有提供关于目标论文的具体评价。",
+      "evidence": [
+        "引用片段没有涉及目标论文的具体内容或评价。",
+        "引用片段主要是关于IEEE组织和版权信息。",
+        "缺乏对目标论文方法有效性或局限性的讨论。"
+      ],
+      "confidence": 0.0
+    }
+  },
+  {
+    "analyzed_paper_id": "16596306561613591558",
+    "analyzed_paper_title": "",
+    "citing_paper_id": "8oKTYOBPovYJ",
+    "citing_paper_title": "Conditional residual coding: A remedy for bottleneck problems in conditional inter frame coding",
+    "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10416172/",
+    "big_name_authors": [
+      {
+        "total_citations": 8060,
+        "h_index": 43,
+        "i10_index": 203,
+        "name": "André Kaup",
+        "affiliations": "Professor, Friedrich-Alexander University Erlangen-Nuremberg",
+        "email": "Verified email at fau.de",
+        "interests": [
+          "Image and Video Coding",
+          "Multimedia Signal Processing"
+        ],
+        "position": "Professor",
+        "is_senior_position": true
+      }
+    ],
+    "source_type": "html",
+    "snippets": [
+      "Privacy & Opting Out of Cookies",
+      "A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.",
+      "© Copyright 2026 IEEE - All rights reserved. Use of this web site signifies your agreement to the terms and conditions."
+    ],
+    "llm_judgement": {
+      "stance": "uncertain",
+      "evaluation": "引用论文未直接评价目标论文的具体内容或方法，因此无法明确判断其态度。引用片段主要涉及版权和组织信息，没有提供关于目标论文的有效性或局限性的具体评论。",
+      "evidence": [
+        "引用片段未涉及目标论文的具体内容或评价。",
+        "引用论文的内容主要集中在版权和组织信息上。",
+        "缺乏对目标论文的直接分析或比较。"
+      ],
+      "confidence": 0.5
+    }
+  },
+  {
+    "analyzed_paper_id": "16596306561613591558",
+    "analyzed_paper_title": "",
+    "citing_paper_id": "t6e534pabykJ",
+    "citing_paper_title": "Survey on visual signal coding and processing with generative models: Technologies, standards, and optimization",
+    "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10535893/",
+    "big_name_authors": [
+      {
+        "total_citations": 15745,
+        "h_index": 65,
+        "i10_index": 230,
+        "name": "Zhibo Chen",
+        "affiliations": "Professor@University of Science and Technology of China",
+        "email": "Verified email at ieee.org",
+        "interests": [
+          "Generative AI",
+          "visual signal representation",
+          "video coding",
+          "video analysis and processing"
+        ],
+        "position": "Professor",
+        "is_senior_position": true
+      },
+      {
+        "total_citations": 4369,
+        "h_index": 27,
+        "i10_index": 60,
+        "name": "Heming Sun",
+        "affiliations": "Associate Professor, Faculty of Engineering, Yokohama National University",
+        "email": "Verified email at ynu.ac.jp",
+        "interests": [
+          "Image and Video Compression",
+          "Generative Model",
+          "FPGA",
+          "ASIC"
+        ],
+        "position": "Associate Professor",
+        "is_senior_position": true
+      }
+    ],
+    "source_type": "html",
+    "snippets": [
+      "Privacy & Opting Out of Cookies",
+      "A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.",
+      "© Copyright 2026 IEEE - All rights reserved. Use of this web site signifies your agreement to the terms and conditions."
+    ],
+    "llm_judgement": {
+      "stance": "uncertain",
+      "evaluation": "引用论文没有直接评价目标论文的内容或方法，因此无法明确判断其态度。引用片段主要涉及版权和组织信息，没有提供相关的评价。",
+      "evidence": [
+        "引用片段未涉及目标论文的具体内容或评价。",
+        "引用片段主要是关于IEEE组织和版权信息。",
+        "缺乏对目标论文的直接分析或比较。"
+      ],
+      "confidence": 0.0
+    }
+  },
+  {
+    "analyzed_paper_id": "16596306561613591558",
+    "analyzed_paper_title": "",
+    "citing_paper_id": "6njW-wUhaNUJ",
+    "citing_paper_title": "Ultra-low bitrate face video compression based on conversions from 3d keypoints to 2d motion map",
+    "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/10811831/",
+    "big_name_authors": [
+      {
+        "total_citations": 22086,
+        "h_index": 69,
+        "i10_index": 299,
+        "name": "Shiqi Wang 王诗淇",
+        "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+        "email": "Verified email at cityu.edu.hk",
+        "interests": [
+          "AI",
+          "Visual Communication",
+          "Multimedia",
+          "Vision",
+          "Information Forensics and Security"
+        ],
+        "position": "Professor",
+        "is_senior_position": true
+      }
+    ],
+    "source_type": "html",
+    "snippets": [
+      "Privacy & Opting Out of Cookies",
+      "A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.",
+      "© Copyright 2026 IEEE - All rights reserved. Use of this web site signifies your agreement to the terms and conditions."
+    ],
+    "llm_judgement": {
+      "stance": "uncertain",
+      "evaluation": "引用论文未提供具体的评价或态度信息，因此无法判断其对目标论文的看法。",
+      "evidence": [],
+      "confidence": 0.0
+    }
+  },
+  {
+    "analyzed_paper_id": "16596306561613591558",
+    "analyzed_paper_title": "",
+    "citing_paper_id": "3kGi0KecAfcJ",
+    "citing_paper_title": "DeepDC: Deep distance correlation as a perceptual image quality evaluator",
+    "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/11271116/",
+    "big_name_authors": [
+      {
+        "total_citations": 22086,
+        "h_index": 69,
+        "i10_index": 299,
+        "name": "Shiqi Wang 王诗淇",
+        "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+        "email": "Verified email at cityu.edu.hk",
+        "interests": [
+          "AI",
+          "Visual Communication",
+          "Multimedia",
+          "Vision",
+          "Information Forensics and Security"
+        ],
+        "position": "Professor",
+        "is_senior_position": true
+      }
+    ],
+    "source_type": "html",
+    "snippets": [
+      "Privacy & Opting Out of Cookies",
+      "A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.",
+      "© Copyright 2026 IEEE - All rights reserved. Use of this web site signifies your agreement to the terms and conditions."
+    ],
+    "llm_judgement": {
+      "stance": "uncertain",
+      "evaluation": "引用论文未直接评价目标论文的内容或方法，因此无法确定其态度和评价。",
+      "evidence": [],
+      "confidence": 0.0
+    }
+  },
+  {
+    "analyzed_paper_id": "16596306561613591558",
+    "analyzed_paper_title": "",
+    "citing_paper_id": "Rm5dXHjrrIMJ",
+    "citing_paper_title": "Generative human video compression with multi-granularity temporal trajectory factorization",
+    "citing_paper_link": "https://ieeexplore.ieee.org/abstract/document/11119716/",
+    "big_name_authors": [
+      {
+        "total_citations": 22086,
+        "h_index": 69,
+        "i10_index": 299,
+        "name": "Shiqi Wang 王诗淇",
+        "affiliations": "Professor, Department of Computer Science, City University of Hong Kong",
+        "email": "Verified email at cityu.edu.hk",
+        "interests": [
+          "AI",
+          "Visual Communication",
+          "Multimedia",
+          "Vision",
+          "Information Forensics and Security"
+        ],
+        "position": "Professor",
+        "is_senior_position": true
+      }
+    ],
+    "source_type": "html",
+    "snippets": [
+      "Privacy & Opting Out of Cookies",
+      "A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.",
+      "© Copyright 2026 IEEE - All rights reserved. Use of this web site signifies your agreement to the terms and conditions."
+    ],
+    "llm_judgement": {
+      "stance": "uncertain",
+      "evaluation": "引用论文没有直接评价目标论文的内容或方法，因此无法确定其态度。引用片段主要涉及版权和组织信息，没有提供关于目标论文的具体评价。",
+      "evidence": [
+        "引用论文中没有涉及目标论文的具体内容或评价。",
+        "引用片段主要集中在版权和组织信息上。",
+        "缺乏对目标论文方法有效性或局限性的讨论。"
+      ],
+      "confidence": 0.0
+    }
+  }
+]

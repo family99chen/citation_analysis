@@ -1,0 +1,4 @@
+serpapi
+requests
+beautifulsoup4
+pypdf
